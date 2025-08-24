@@ -1,0 +1,12 @@
+.card {
+    background-color: #5e306d;
+    color: #ffff;
+    padding: 1rem;
+    border-radius: 1.5rem;
+  }
+  
+  .card h1 {
+    text-transform: uppercase;
+    font-family: sans-serif;
+  }
+  
